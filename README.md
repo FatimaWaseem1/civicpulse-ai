@@ -1,5 +1,7 @@
 # CivicPulse AI
 
+**[Try the live demo](https://fatima-civicpulse.streamlit.app)** It may take a minute to wake up.
+
 A hackathon prototype that lets you test a draft policy clause on four AI stakeholders before it becomes law.
 
 Paste in a clause and four Gemini personas (small business, economist, local council and green transition) each score it from 0 to 100 and explain why. The app charts the scores and exports a PDF brief.
