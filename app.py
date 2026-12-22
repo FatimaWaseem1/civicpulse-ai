@@ -252,6 +252,10 @@ tab_geo, tab_agents, tab_web3, tab_nlp = st.tabs([
     "📊 Public Sentiment Clustering"
 ])
 
+if run_button and not os.getenv("GOOGLE_API_KEY"):
+    st.warning("This demo needs a Gemini API key. Set GOOGLE_API_KEY to run it.")
+    st.stop()
+
 if run_button:
     with st.spinner("🤖 Executing Multi-Agent Simulation & Generating Hash..."):
         sim_engine = PolicySimulationEngine()
